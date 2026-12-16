@@ -1,0 +1,95 @@
+.app-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #1e293b;
+}
+
+.dashboard,
+.form-section,
+.employee-section {
+  background: white;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+}
+
+.stats-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #e8f0fe;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.stat-card p {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 150px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #e8f0fe;
+}
+
+@media (max-width: 650px) {
+  .app-container {
+    padding: 12px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+}
+
